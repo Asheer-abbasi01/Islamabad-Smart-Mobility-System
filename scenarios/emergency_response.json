@@ -1,0 +1,17 @@
+{
+    "id": "emergency_response",
+    "description": "Emergency ambulance dispatch with road block incident",
+    "events": [
+        {
+            "type": "call",
+            "service": "emergency",
+            "start": "Blue Area",
+            "goal": "PIMS"
+        },
+        {
+            "type": "incident",
+            "node": "F-10",
+            "description": "Road accident blocks F-10"
+        }
+    ]
+}

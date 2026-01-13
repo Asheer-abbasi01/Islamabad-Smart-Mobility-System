@@ -1,0 +1,41 @@
+{
+    "id": "algorithm_benchmark",
+    "description": "Algorithm Performance Comparison - Designed to highlight differences",
+    "events": [
+        {
+            "type": "call",
+            "service": "test",
+            "start": "Margalla",
+            "goal": "I-9",
+            "description": "Long distance route (tests heuristic efficiency)"
+        },
+        {
+            "type": "call",
+            "service": "test",
+            "start": "Blue Area",
+            "goal": "PIMS",
+            "description": "Multiple path options (tests optimality)"
+        },
+        {
+            "type": "call",
+            "service": "test",
+            "start": "G-9",
+            "goal": "F-10",
+            "description": "Complex routing (tests exploration strategy)"
+        },
+        {
+            "type": "call",
+            "service": "test",
+            "start": "I-8",
+            "goal": "Margalla",
+            "description": "Indirect path (tests search depth)"
+        },
+        {
+            "type": "call",
+            "service": "test",
+            "start": "F-6",
+            "goal": "I-9",
+            "description": "Wide search space (tests efficiency)"
+        }
+    ]
+}

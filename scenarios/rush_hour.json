@@ -1,0 +1,74 @@
+{
+    "id": "rush_hour",
+    "description": "Morning Rush Hour - Multiple commuters and deliveries",
+    "events": [
+        {
+            "type": "call",
+            "service": "commute",
+            "start": "I-9",
+            "goal": "Blue Area",
+            "description": "Office worker commute"
+        },
+        {
+            "type": "call",
+            "service": "commute",
+            "start": "G-9",
+            "goal": "F-7",
+            "description": "School run"
+        },
+        {
+            "type": "call",
+            "service": "delivery",
+            "start": "F-10",
+            "goal": "G-8",
+            "description": "Morning package delivery"
+        },
+        {
+            "type": "call",
+            "service": "commute",
+            "start": "Margalla",
+            "goal": "Blue Area",
+            "description": "Tourist to city center"
+        },
+        {
+            "type": "incident",
+            "node": "Zero Point",
+            "description": "Traffic signal malfunction at Zero Point"
+        },
+        {
+            "type": "call",
+            "service": "emergency",
+            "start": "Blue Area",
+            "goal": "PIMS",
+            "description": "Medical emergency"
+        },
+        {
+            "type": "call",
+            "service": "delivery",
+            "start": "G-6",
+            "goal": "F-10",
+            "description": "Food delivery"
+        },
+        {
+            "type": "call",
+            "service": "commute",
+            "start": "I-8",
+            "goal": "G-7",
+            "description": "Business meeting commute"
+        },
+        {
+            "type": "call",
+            "service": "delivery",
+            "start": "Blue Area",
+            "goal": "I-9",
+            "description": "Express courier"
+        },
+        {
+            "type": "call",
+            "service": "commute",
+            "start": "F-8",
+            "goal": "G-9",
+            "description": "University student"
+        }
+    ]
+}
